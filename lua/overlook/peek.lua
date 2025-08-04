@@ -4,6 +4,7 @@ local adapters = {
   marks = require("overlook.adapter.marks"),
   definition = require("overlook.adapter.definition"),
   cursor = require("overlook.adapter.cursor"),
+  peek = require("overlook.adapter.peek"),
 }
 
 --- Generic peek function that calls the appropriate adapter's get() method

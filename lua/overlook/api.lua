@@ -40,6 +40,41 @@ M.peek_definition = function()
   Peek.definition()
 end
 
+---@class Pos
+---@field character number
+---@field line number
+
+---@class Position
+---@field end Pos
+---@field start Pos
+
+---@class UserData
+---@field originSelectionRange Position
+---@field targetRange Position
+---@field targetSelectionRange Position
+---@field targetUri string
+
+---@class QuickfixListFile https://neovim.io/doc/user/vimfn.html#setqflist()
+---@field bufnr number
+---@field filename string
+---@field module string
+---@field lnum number
+---@field end_lnum number
+---@field pattern string
+---@field col number
+---@field vcol number
+---@field end_col number
+---@field nr number
+---@field text string
+---@field type string
+---@field valid string
+---@field user_data UserData
+
+---@param file QuickfixListFile
+M.peek = function(file)
+  Peek.peek(file)
+end
+
 --- Peek at the current cursor position.
 ---
 --- Creates a floating popup window at the current cursor position, displaying
